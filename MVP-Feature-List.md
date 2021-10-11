@@ -8,7 +8,7 @@
 * Logged-out users are directed to the home page.
 
 ### 2. Artist Page
-* A page with of artist and their music
+* A page with of the artist and their music
 
 ### 3. Song Player
 * Logged in users can post songs.
