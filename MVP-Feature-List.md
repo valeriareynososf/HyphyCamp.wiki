@@ -4,7 +4,6 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like posting songs and making comments).
-* Logged-in users are directed to their profile page which displays their songs.
 * Logged-out users are directed to the home page.
 
 ### 2. Artist Page
